@@ -1,0 +1,234 @@
+\documentclass[12pt, a4paper]{article}
+% Подключение необходимых пакетов (согласно инструкции и Заданию 6)
+\usepackage[utf8]{inputenc}
+\usepackage[T2A]{fontenc}
+\usepackage{amsmath, amssymb, amsfonts, amsthm, mathrsfs}
+\usepackage[russian]{babel}
+\usepackage[usenames]{color}
+\usepackage{colortbl}
+% Команда из Задания 2 для увеличения размера символов в дробях
+\newcommand{\D}{\displaystyle}
+\begin{document}
+\section*{Лабораторная работа 4. Вариант 5}
+% --- ЗАДАНИЕ 1 ---
+\subsection*{Задание 1}
+Внутри строки: $a+b$, $a-b$, $a_{b+c}^{de}$, $\frac{b+c}{de}$, $\sqrt{a}$, $\sqrt[n]{a}$.
+Выключные формулы:
+$$A$$
+\[a_{b+c}^{de}\]
+\textbf{Задания для самостоятельной работы (Вариант 5):}
+$$ x_{1,2} = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a} $$
+% --- ЗАДАНИЕ 2 ---
+\subsection*{Задание 2}
+Исходная формула с уменьшенными размерами индексов:
+$$ b^2 + \frac{a^1}{b_1 + \frac{a^2}{b_2 + \frac{a^3}{b_3}}} $$
+Формула с одинаковыми размерами (стиль \texttt{\textbackslash displaystyle}):
+$$ b^2 + \frac{a^1}{\D b_1 + \frac{a^2}{\D b_2 + \frac{a^3}{b_3}}} $$
+Пункт 5 (цепная дробь в двух видах):
+$$ \frac{1}{a_1 + \frac{1}{a_3 + \frac{1}{a_5 + \frac{1}{a_7}}}} \qquad \text{и} \qquad \frac{1}{\D a_1 + \frac{1}{\D a_3 + \frac{1}{\D a_5 + \frac{1}{a_7}}}} $$
+% --- ЗАДАНИЕ 3 ---
+\subsection*{Задание 3}
+
+Функция \varphi(x):
+$$ \varphi(x) = \begin{cases}
+0, & \text{если } x \leq 0, \
+e^{-1/x}, & \text{если } x > 0
+\end{cases} $$
+
+Пункт 4 (самостоятельный ввод функций):
+
+а)
+$$ y = \begin{cases}
+0, & \text{если } x \leq -1 \text{ или } x \geq 1 \
+\sqrt{1-x^2}, & -1 < x < 1
+\end{cases} $$
+
+б)
+$$ y = \begin{cases}
+\sin(x), & \text{если } x \leq a \
+x^2, & \text{если } a < x \leq b \
+\sqrt{x}, & \text{если } x > b
+\end{cases} $$
+
+в)
+$$ y = \begin{cases}
+e^{\sin x} + \sqrt{x^2+3}, & \text{если } x > 2 \
+x^4 + \cos e^x, & \text{если } 1 < x \leq 2 \
+\sqrt{x^4+3} + e^{x \cos x}, & \text{если } 0 < x \leq 1 \
+0, & \text{если } x \leq 0
+\end{cases} $$
+
+% --- ЗАДАНИЕ 4 ---
+\subsection*{Задание 4}
+Система уравнений с ручной нумерацией:
+$$
+\begin{cases}
+a_{11}x_1 + a_{12}x_2 = b_1 \\
+a_{21}x_1 + a_{22}x_2 = b_2 \\
+a_{31}x_1 + a_{32}x_2 = b_3
+\end{cases} \eqno (1)
+$$
+Пункт 5 (самостоятельный ввод систем):
+$$
+\begin{cases}
+a_{11}x + a_{12}y = b_1 \\
+a_{21}x + a_{22}y = b_2
+\end{cases} \eqno (2)
+$$
+
+$$
+\begin{cases}
+-x + y - z = 1 \\
+2x - y - z = 2 \\
+x + 2y + 4z = 0
+\end{cases} \eqno (3)
+$$
+$$
+\begin{cases}
+-x_1 + x_2 - x_3 + 2x_4 = 1 \\
+2x_1 - x_2 - 2x_3 + x_4 = 0 \\
+3x_1 + x_2 + x_3 - x_4 = -1 \\
+4x_1 + 2x_2 - x_3 - 2x_4 = -2
+\end{cases} \eqno (4)
+$$
+
+% --- ЗАДАНИЕ 5 ---
+\subsection*{Задание 5}
+Система без знака фигурной скобки с отключением нумерации второго уравнения:
+\begin{eqnarray}
+a_{11}x_1 + a_{12}x_2 = b_1 \
+\nonumber a_{21}x_1 = b_2 \
+a_{31}x_1 + a_{32}x_2 = b_3
+\end{eqnarray}
+% --- ЗАДАНИЕ 6 ---
+\subsection*{Задание 6}
+Знак системы справа:
+$$
+\left.
+\begin{array}{l}
+a_{11}x_1 + a_{12}x_2 = b_1 \\
+a_{21}x_1 = b_2 \\
+a_{31}x_1 + a_{32}x_2 = b_2
+\end{array}
+\right\}
+$$
+
+Система с полужирным шрифтом, увеличенным размером \texttt{\textbackslash Large} и одним номером:
+$$
+{\Large \begin{array}{l}
+{\bf a_{11}x_1 + a_{12}x_2 = b_1} \\
+{\bf a_{21}x_1 = b_2} \\
+{\bf a_{31}x_1 + a_{32}x_2 = b_2}
+\end{array}} \eqno (5)
+$$
+
+Выделение уравнений цветом:
+\begin{equation*}
+\begin{cases}
+\colorbox{green}{{\color{blue}$a_{11}x_1 + a_{12}x_2 = b_1$}} \
+{\color{blue}a_{21}x_1 + a_{22}x_2 = b_2} \
+\colorbox{red}{$a_{31}x_1 + a_{32}x_2 = b_2$}
+\end{cases}
+\end{equation*}
+
+\textbf{Задания для самостоятельной работы:}
+$$
+\begin{cases}
+2x + 5y = 10 \\
+3x - 2y = 1
+\end{cases}
+$$
+
+% --- ЗАДАНИЕ 7  ---
+\subsection*{Задание 7}
+\begin{equation}
+\begin{split}
+S \leq \int_0^{\phi_0} \int_0^{\rho_0} \left| \frac{\partial}{\partial \phi} \wedge \frac{\partial}{\partial \rho} \right| d\phi, d\rho &= \int_0^{\phi_0} d\phi \int_0^{\rho_0} \left| \frac{\partial}{\partial \phi} \right| d\rho \leq \
+\int_0^{\phi_0} d\phi \int_0^{\rho_0} \frac{1}{\sqrt{K_0}}
+\sin(\sqrt{K_0}\rho), d\rho &= \frac{2\phi_0}{K_0} \sin^2 \frac{\sqrt{K_0}\rho_0}{2}
+\end{split}
+\end{equation}
+% --- ИНТЕГРАЛЫ  ---
+\subsection*{Интегралы}
+Примеры из теоретической части:
+$$\int\limits_V f(x)dx \qquad \int_a^b f(x)dx \qquad \int\limits_a^b f(x)dx $$
+$$\iint\limits_V f(x)dx \qquad \iiint\limits_V f(x)dx \qquad \oint\limits_V f(x)dx $$
+\textbf{Задания для самостоятельной работы:}
+$$ \iint\limits_{(P)} (x^2 + y^2)dxdy $$
+% --- ЗАДАНИЕ 9 ---
+\subsection*{Задание 9}
+$$
+\begin{array}{ccc}
+S^{\mathcal{W}_\Lambda}\otimes T & \stackrel{j}{\longrightarrow} & T \\
+\Big\downarrow & \searrow & \Big\downarrow\vcenter{\rlap{$\scriptstyle\mathrm{End}\,P$}} \\
+(S\otimes T)/I & = & (S\otimes T)/J
+\end{array}
+$$
+% --- ВЕРХНИЕ И НИЖНИЕ ПРЕДЕЛЫ  ---
+\subsection*{Верхние и нижние пределы}
+Три варианта написания пределов:
+В строке: $m = \sum_{t=1}^{10} x(t)$ \\
+В строке в выключенной форме: $\displaystyle m = \sum_{t=1}^{10} x(t)$ \\
+В выключенном стиле:
+$$ m = \sum_{t=1}^{10} x(t) $$
+\textbf{Задания для самостоятельной работы:}
+$$ \sum_{n=1}^{\infty} \left( \frac{1}{n^2} - \frac{1}{(n+1)^2} \right) $$
+% --- ЗАДАНИЕ 10 (стр. 65-66) ---
+\subsection*{Задание 10}
+а)
+$$\lim_{x \to 0} \left( \frac{\sin(x)}{x} + x^4 \right) dx$$
+б)
+$$\sum_{i=1}^{n} \frac{x^4}{4x^3 + 2x + 8}$$
+в)
+$$\lim_{\lambda \to 0} \sum_{i=0}^{n-1} \omega_i \Delta x_i = 0$$
+\textbf{Задания для самостоятельной работы:}
+$$\lim_{x \to a} \frac{f(x)}{g(x)} = \frac{\lim_{x \to a} f(x)}{\lim_{x \to a} g(x)} = \frac{b}{c}$$
+% --- ЗАДАНИЕ 11: МАТРИЦЫ  ---
+\subsection*{Задание 11}
+Пример матрицы:
+$$
+\begin{array}{ccc}
+a & b & c \\
+d & e & f \\
+t & m & z
+\end{array}
+$$
+Пункт 5 (самостоятельное создание матриц с разным выравниванием):
+а) По центру (\texttt{cccc}):
+$$
+\begin{array}{cccc}
+5 & -3 & 2 & 1 \\
+9 & 0 & -17 & 87 \\
+5 & 7 & 3 & 12
+\end{array}
+$$
+б) По правому краю (\texttt{rrr}):
+$$
+\begin{array}{rrr}
+\Phi & \Psi & B \\
+\Gamma & \Theta & A \\
+T & \Omega & Z
+\end{array}
+$$
+в) По левому краю (\texttt{lll}):
+$$
+\begin{array}{lll}
+a_{11} & a_{12} & a_{13} \\
+a_{21} & a_{22} & a_{23} \\
+a_{31} & a_{32} & a_{33}
+\end{array}
+$$
+\textbf{Задания для самостоятельной работы:}
+$$
+A^4 = \left( \begin{array}{rrr}
+1 & 2 & 0 \\
+-4 & 7 & -1 \\
+4 & -3 & 4
+\end{array} \right) \cdot \left( \begin{array}{rrr}
+1 & 2 & 0 \\
+-4 & 7 & -1 \\
+4 & -3 & 4
+\end{array} \right)
+$$
+
+\end{document}
